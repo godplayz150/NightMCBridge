@@ -1,0 +1,16 @@
+# NightMCBridge 1.21.11 Configuration
+# Drop this into plugins/NightMCBridge/config.yml on your Paper/Purpur server.
+api-url: "https://ais-dev-wxvgtbpozljjkg6lvdaimp-911828197522.asia-southeast1.run.app"
+plugin-token: "PASTE_YOUR_NIGHTMC_PLUGIN_TOKEN_HERE"
+gamemode: "lifesteal" # Set to "lifesteal" or "boxpvp"
+poll-interval-seconds: 5
+stats-sync-seconds: 15
+allowed-command-prefixes:
+  - "lp "
+  - "crates "
+  - "points "
+  - "eco "
+  - "give "
+online-only-prefixes:
+  - "crates "
+  - "give "
